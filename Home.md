@@ -1,13 +1,5 @@
 Welcome to the TGIT wiki!
 
-Getting Started Guide
-
-Installation:
--------------
-
-1. Install the TGIT extension
-2. Install TortoiseGIT (https://code.google.com/p/tortoisegit/)
-3. Install MSysGit (http://msysgit.github.io/)
 
 Options:
 --------
