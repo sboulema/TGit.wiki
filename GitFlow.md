@@ -31,3 +31,22 @@ So what exactly are those gitflow menu items doing?
     10. Push all changes to develop
     11. Push all changes to master
     12. Push the tag
+
+- Start Hotfix
+1. Switch to the master branch
+2. Pull latest changes on master
+3. Create and switch to a new hotfix branch
+
+- Finish Hotfix
+1. Switch to the master branch
+2. Pull latest changes on master
+3. Merge the hotfix branch to master
+4. Tag the hotfix
+5. Switch to the develop branch
+6. Pull latest changes on develop
+7. Merge the hotfix branch to develop
+8. Push all changes to develop
+9. Push all changes to master
+10. Push the tag
+11. Delete the local hotfix branch
+12. Delete the remote hotfix branch
